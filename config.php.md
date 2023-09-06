@@ -7,7 +7,7 @@
 - **$AUTHOR_EMAIL** : your email, used for RSS
 - **$AUTHOR_DESCRIPTION** : your description, is displayed below the posts
 
-- **LIGHT/DARK_BACKGROUND/TEXT/LINKS**: the colors you want for your blog in light & dark mode. Some good ideas can be found on [Allyrocks](http://a11yrocks.com/colorPalette/) and [RandomA11Y](https://www.randoma11y.com/)
+- **$LIGHT/DARK_BACKGROUND/TEXT/LINKS**: the colors you want for your blog in light & dark mode. Some good ideas can be found on [Allyrocks](http://a11yrocks.com/colorPalette/) and [RandomA11Y](https://www.randoma11y.com/)
 
 - **$WEBMENTIONS, $COMMENTO, $KUDO**: set to true or false and input the links if needed to activate / deactivate reactions
 
