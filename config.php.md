@@ -18,7 +18,7 @@
 
 # Homepage display
 - **$SHOW_SUMMARY**: Allows you to display only the summary on the home page
-- **POST_LIMIT**: The number of posts displayed on the homepage
+- **$POST_LIMIT**: The number of posts displayed on the homepage
 
 # Reactions & Comments
 See the [possibilities here](https://github.com/nithou/tiny-blog-engine/wiki/Comments-&-Reactions)
