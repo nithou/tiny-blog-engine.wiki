@@ -15,10 +15,6 @@ For custom CSS, you can edit the file **/assets/css/custom.css**.
 5. Voilà! Your post is now live. The blog displays the latest post first, followed by older ones.
 
 ### Adding a featured image
-
-> [!NOTE]
-> This is a beta under the branch [og-image](https://github.com/nithou/tiny-blog-engine/tree/og-image)
-
 To add a single image post that will be featured, add a frontmatter variable 'img' at the beginning of your post
 
 ```
