@@ -14,6 +14,19 @@ For custom CSS, you can edit the file **/assets/css/custom.css**.
 4. Upload the markdown file to the **/posts** folder.
 5. Voilà! Your post is now live. The blog displays the latest post first, followed by older ones.
 
+### Adding a featured image
+
+> [!NOTE]
+> This is a beta under the branch [og-image](https://github.com/nithou/tiny-blog-engine/tree/og-image)
+
+To add a single image post that will be featured, add a frontmatter variable 'img' at the beginning of your post
+
+```
+---
+img: URL TO YOUR IMAGE
+---
+```
+
 ## Creating Pages
 1. Create a **Markdown file** and name it as you prefer, replacing spaces with dashes (e.g., About Me becomes About-me.md).
 2. Start with a title using the format # Hello World.
