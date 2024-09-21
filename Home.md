@@ -35,7 +35,14 @@ img: URL TO YOUR IMAGE
 
 ## Creating Pages
 1. Create a **Markdown file** and name it as you prefer, replacing spaces with dashes (e.g., About Me becomes About-me.md).
-2. Start with a title using the format # Hello World.
+2. Add a title property like this on top of your file with your title:
+
+```
+---
+title: Septembre 17, 2024
+---
+```
+
 3. Fill the content as desired.
 4. Upload the markdown file to the **/pages** folder.
 5. Your new page is now seamlessly added to the navigation.
