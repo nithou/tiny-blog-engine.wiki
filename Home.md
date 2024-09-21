@@ -14,6 +14,7 @@ For custom CSS, you can edit the file **/assets/css/custom.css**.
 `---`
 `title: Septembre 17, 2024`
 `---`
+
 3. Write your content freely.
 4. Upload the markdown file to the **/posts** folder.
 5. Voilà! Your post is now live. The blog displays the latest post first, followed by older ones.
