@@ -2,7 +2,7 @@
 0. Activate mod_headers in your Apache settings (sudo a2enmod headers & systemctl restart apache2 (thanks to @dmpop))
 1. Duplicate this repository to your desired location.
 2. Edit the **[config.php](https://github.com/nithou/tiny-blog-engine/wiki/config.php)** file (Remember to set the blog link to your final blog URL).
-3. Replace the files located at /assets/img/**icon.png** and /assets/img/**og.png**.
+3. Replace the files /assets/img/**icon.png**, /assets/img/**author.jpg** and /assets/img/**og.png**.
 4. Upload the entire repository to your FTP server.
 
 For custom CSS, you can edit the file **/assets/css/custom.css**.
