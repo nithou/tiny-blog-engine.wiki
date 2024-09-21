@@ -11,9 +11,11 @@ For custom CSS, you can edit the file **/assets/css/custom.css**.
 1. Create a **Markdown file** following the format **YYYY-MM-DD.md** (e.g., 2023-09-27.md).
 2. Add a title property like this on top of your file with your title:
 
-`---`
-`title: Septembre 17, 2024`
-`---`
+```
+---
+title: Septembre 17, 2024
+---
+```
 
 3. Write your content freely.
 4. Upload the markdown file to the **/posts** folder.
@@ -22,10 +24,11 @@ For custom CSS, you can edit the file **/assets/css/custom.css**.
 
 
 ### Adding a featured image
-To add a single image post that will be featured, add a frontmatter variable 'img' at the beginning of your post
+To add a single image post that will be featured, add a frontmatter property 'img' at the beginning of your post, after the title property
 
 ```
 ---
+title: Septembre 17, 2024
 img: URL TO YOUR IMAGE
 ---
 ```
