@@ -9,10 +9,16 @@ For custom CSS, you can edit the file **/assets/css/custom.css**.
 
 ## Writing Blog Posts
 1. Create a **Markdown file** following the format **YYYY-MM-DD.md** (e.g., 2023-09-27.md).
-2. Begin with a title using the format # Hello World.
+2. Add a title property like this on top of your file with your title:
+
+`---`
+`title: Septembre 17, 2024`
+`---`
 3. Write your content freely.
 4. Upload the markdown file to the **/posts** folder.
 5. Voilà! Your post is now live. The blog displays the latest post first, followed by older ones.
+
+
 
 ### Adding a featured image
 To add a single image post that will be featured, add a frontmatter variable 'img' at the beginning of your post
