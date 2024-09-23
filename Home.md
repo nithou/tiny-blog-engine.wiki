@@ -31,6 +31,20 @@ img: URL TO YOUR IMAGE
 ---
 ```
 
+### All posts properties
+The engine can uses several other properties, like this:
+
+```
+---
+title: Your custom post title
+published_date: For a date string (2024-09-23 11:09)
+description: For a custom meta description
+img: For a custom featured image at the bottom of the article
+---
+```
+
+The engine will always start to look for those meta and fall back to defaults if it doesn't find them. If no published_date is set, it will use the last file modification date. If no description is set, it will parse the first line of the post to generate a description.
+
 ## Creating Pages
 1. Create a **Markdown file** and name it as you prefer, replacing spaces with dashes (e.g., About Me becomes About-me.md).
 2. Add a title property like this on top of your file with your title:
@@ -50,17 +64,3 @@ Feel free to contribute, modify, and enhance the Tiny Blog Engine to suit your b
 If you have any questions, suggestions, or issues, please don't hesitate to open an issue or reach out. 
 
 Happy blogging!
-
-## All posts properties
-The engine can uses several other properties, like this:
-
-```
----
-title: Your custom post title
-published_date: For a date string (2024-09-23 11:09)
-description: For a custom meta description
-img: For a custom featured image at the bottom of the article
----
-```
-
-The engine will always start to look for those meta and fall back to defaults if it doesn't find them. If no published_date is set, it will use the last file modification date. If no description is set, it will parse the first line of the post to generate a description.
