@@ -40,10 +40,15 @@ title: Your custom post title
 published_date: For a date string (2024-09-23 11:09)
 description: For a custom meta description
 img: For a custom featured image at the bottom of the article
+type: single by default, anything you want
 ---
 ```
 
 The engine will always start to look for those meta and fall back to defaults if it doesn't find them. If no published_date is set, it will use the last file modification date. If no description is set, it will parse the first line of the post to generate a description.
+
+### Post types
+
+The engine manages different post types through custom classes that are applied in list view (home & archive). You can use those to target specific type of posts in your custom CSS, for example: article.single or article.short
 
 ## Creating Pages
 1. Create a **Markdown file** and name it as you prefer, replacing spaces with dashes (e.g., About Me becomes About-me.md).
